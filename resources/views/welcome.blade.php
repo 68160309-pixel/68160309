@@ -6,39 +6,29 @@
     <link rel="stylesheet" href="css/mycss.css">
     <style>
         <style>
-    /* สีพื้นหลังทั้งหน้า */
      body {
         background-color: lightblue;
-        font-family: Tahoma;
+        font-family: "Prompt", sans-serif;
     }
-
-    /* หัวข้อ */
     h1 {
-        color: rgb(0, 127, 237);
+        color: rgb(0, 47, 129);
         text-align: center;
     }
-
-    /* ตาราง */
     table {
         background-color: white;
         margin: auto;
         padding: 20px;
         border: 3px solid rgb(0, 127, 237);
     }
-
-    /* ช่องกรอก */
     input, textarea, select {
         padding: 5px;
         margin: 3px;
     }
-
-    /* ปุ่ม Submit */
     input[type="submit"] {
         background-color: green;
         color: white;
     }
 
-    /* ปุ่ม Reset */
     input[type="reset"] {
         background-color: red;
         color: white;
